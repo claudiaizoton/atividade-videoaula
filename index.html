@@ -5,9 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard</title>
     <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="paginainicial.css">
 </head>
+
 <body>
-    <div class="coluna coluna-esquerda">
+    <div class="coluna-esquerda">
        
         <img src="img/logo_hidroponia.svg" alt="Logo do Sistema de Hidroponia" width="150px" />
         
@@ -18,7 +20,7 @@
                     Início                    
                 </a>
             </li>
-            <li><a href="sensores.html">
+            <li><a href="#sensores">
                 <iconify-icon icon="fa-solid:cogs"></iconify-icon>
                 
                 Sensores</a></li>
@@ -30,14 +32,65 @@
                  Sistemas</a></li>
         </ul>
     </div>
-    <div class="coluna coluna-direita">
-        <h1>Coluna Direita</h1>
-       
-        <!-- Conteúdo da coluna direita -->
+
+
+    <div class="coluna-direita">
+    <main class="main-content">
+                <section class="intro-section">
+                    <div class="intro-title-box">
+                        <h1 class="intro-title">Você sabe o que é <span class="highlight">HIDROPONIA?</span></h1>
+                    </div>
+
+                    <div class="intro-details">
+                        <img 
+                            src="https://media.licdn.com/dms/image/v2/D5612AQGnTpxs6RO5Ng/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1711038145933?e=2147483647&v=beta&t=cG0LJTnv9e1gTDrTKTns83s1viYPEnbYXmU5tz2jmrs" 
+                            alt="Imagem de torres de cultivo hidropônico vertical" 
+                            class="content-image-small"
+                        />
+
+                        <div class="text-block">
+                            
+                                <p>A hidroponia é uma forma de cultivo sem usar terra.</p>
+                         
+                            <p class="explanation">Em vez de buscar nutrientes no solo, as plantas recebem uma 'água nutritiva' direto nas raízes. É como trocar um solo imprevisível por uma alimentação balanceada e controlada.</p>
+                            
+                            <h2 class="benefits-title">Os benefícios da hidroponia:</h2>
+                    
+                                <p><strong>Mais Rápido:</strong> As plantas crescem muito mais rápido (às vezes na metade do tempo) porque não gastam energia procurando comida.</p>
+                               <br>
+                                <p><strong>Mais Produção:</strong> Você colhe muito mais no mesmo espaço, pois podemos plantar mais perto.</p>
+                                <br>
+                                <p><strong>Economia Enorme:</strong> Gasta até 90% menos água (pois ela circula) e usa muito menos agrotóxicos (porque as pragas vêm da terra).</p>
+                              <br>
+                                <p><strong>Colheita o Ano Todo:</strong> Você não depende da chuva ou da estação.</p>
+                              
+                    
+                        </div>
+                    </div>
+                </section>
+
+                <!-- img estufa --><section class="farm-image-section">
+                    <img 
+                        src="https://hortivinyl.com.br/wp-content/uploads/2022/03/Voce-sabe-o-que-e-Hidroponia.jpg" 
+                        alt="Vista interna de uma grande estufa com cultivos hidropônicos em fileiras" 
+                        class="content-image-large"
+                    />
+                </section>
+
+                <!-- cta +/- --><section class="callout-section">
+                    <img 
+                        src="https://123ecos.com.br/wp-content/uploads/2023/04/hidroponia.jpg" 
+                        alt="Mão colhendo alface em sistema hidropônico" 
+                        class="content-image-callout"
+                    />
+                    
+                    <div class="text-block callout-text">
+                        <p>Nós projetamos, instalamos e ajustamos o sistema (o equilíbrio exato de nutrientes) para que tudo isso funcione. Basicamente, nós cuidamos da parte técnica e você, da colheita.</p>
+                    </div>
+                </section>
+            </main>
+        </div>
     </div>
-
-
     <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
-   
 </body>
 </html>
