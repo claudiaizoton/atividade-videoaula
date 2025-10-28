@@ -35,16 +35,6 @@ body {
     border-right: 1px solid var(--cor-logo);
 }
 
-.coluna-direita h1 {
-    margin-bottom: 25px;
-}
-
-.coluna-direita {
-    flex-grow: 4;
-
-    background-color: var(--cor-coluna-direita);
-}
-
 .coluna-esquerda ul {
     list-style: none;
     padding: 0;
@@ -66,7 +56,7 @@ body {
     transition: background-color 0.3s;
 }
 
-.coluna-esquerda a:hover {   
+.coluna-esquerda a:hover {  
     background-color: var(--cor-coluna-esquerda);
     color:black;    
     font-weight: 600;
@@ -75,3 +65,103 @@ body {
 .coluna-esquerda a iconify-icon {
     margin-right: 10px;
 }
+
+.coluna-direita {
+    flex-grow: 4;
+    background-color: var(--cor-coluna-direita);
+    padding: 40px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.coluna-direita h1 {
+    margin-bottom: 25px;
+    color: var(--cor-logo);
+    font-size: 28px;
+    text-align: left;
+}
+
+.coluna-direita h2 {
+    margin-top: 30px;
+    color: var(--cor-logo);
+    font-size: 22px;
+}
+
+.coluna-direita h3 {
+    margin-top: 15px;
+    color: #2b2b2b;
+}
+
+.coluna-direita p {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.coluna-direita ul {
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.coluna-direita li {
+    margin-bottom: 8px;
+}
+
+.coluna-direita hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 30px 0;
+}
+
+.coluna-direita .destaque {
+    color: var(--cor-logo);
+    font-weight: bold;
+}
+
+.sensor-section {
+    margin-bottom: 40px;
+}
+
+.imagens-sensores-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: space-between; /* Distribui os itens */
+        }
+
+        .card-imagem-sensor {
+            background-color: #f7f7f7;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            padding: 15px;
+            text-align: center;
+            width: calc(33.33% - 14px); /* 3 cards por linha no desktop */
+            min-width: 250px; /* Garante que o card não fique muito estreito */
+            flex-grow: 1;
+            transition: transform 0.3s;
+        }
+
+        .card-imagem-sensor:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-imagem-sensor img {
+            width: 100%;
+            height: 150px; /* Altura fixa para as imagens */
+            object-fit: cover; /* Garante que a imagem cubra o espaço sem distorcer */
+            border-radius: 8px;
+            margin-bottom: 10px;
+            border: 1px solid #ddd;
+        }
+
+        .card-imagem-sensor h4 {
+            color: var(--cor-logo);
+            font-size: 1.1em;
+            margin-bottom: 5px;
+        }
+
+        .card-imagem-sensor p {
+            font-size: 0.9em;
+            color: #666;
+            margin-bottom: 0;
+        }
